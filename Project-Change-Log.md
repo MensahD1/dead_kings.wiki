@@ -1,12 +1,12 @@
 December 24, 2018
 
-*Created Persona Class
-*Created Stat Interface
-*Created Armor Interface
-*Created Weapon Interface
-*Created Item Class
-*Created Armor Class
-*Created Weapon Class
+* Created Persona Class
+* Created Stat Interface
+* Created Armor Interface
+* Created Weapon Interface
+* Created Item Class
+* Created Armor Class
+* Created Weapon Class
 
 December 26, 2018
 
