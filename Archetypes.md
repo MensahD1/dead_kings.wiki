@@ -1,4 +1,4 @@
-Archetype Dash
+Archetypes
 ***
 
 **ASSASSIN**
@@ -6,7 +6,7 @@ Archetype Dash
 * Style: Very High Damage, High Speed, High Shred
 * Primary Weapon: Steel Twin-Daggers
 * Secondary Weapon: Throwing Darts
-* Finisher: ["BEHIND YOU"] The "ASSASSIN" teleports behind targets location undetected and stabs the target in the    back with their daggers.
+* Finisher: ["BEHIND YOU"] The "ASSASSIN" teleports behind targets location undetected and stabs the target in the    back with their daggers, if the enemy is below a certain health level a ASSASSINATION will be performed, instantly killing the foe.
 * Background: The "ASSASSIN" archetype has very high damage and speed, with low defense and health. Driven by hatred for their enemies, the "ASSASSIN" is willing to sacrifice these things and much more for power. The "ASSASSIN" travels the world in search of thoose who have wronged them. Blinded by their need of revenge, they are unable to find themselves...
 *** 
 
@@ -60,6 +60,6 @@ Archetype Dash
 * Style: Balanced, Very High Speed
 * Primary Weapon: Wind Scythe
 * Secondary Weapon: Tome of Winds 
-* Finisher: ["WHIRLWIND"] The "TEMPEST" 
-* Background: The "TEMPEST" archetype has high damage, shred and furor supply and is an energy based archetype. The "RAIJIN" has low defense and average amounts in other stats The basic attacks of the "RAIJIN" archetype attack charges onto the enemy, which can be manipulated in many ways. The "RAIJIN" archetype is a worshiper of an ancient thunder god. The "RAIJIN" is reserved, quiet and care not for the things of this world. They fight to honor themselves and their beliefs, caring little for the distractions around them.
+* Finisher: ["WHIRLWIND"] The "TEMPEST" emits a rampage of furious winds from their body, blasting the enemy into the air reducing power, defense and and just as quickly disappears, letting the enemy plummet to the ground. The whirlwind gives the "TEMPEST" a power and defense boost equal to that lost by the enemy. The whirlwind also restores health and furor based on damage done. At max Storm Meter, the "TEMPEST" continues their attack by cloaking themselves in winds and diving at the enemy, dealing damage and leaving them unable to attack.
+* Background: The "TEMPEST" is the fastest archetype and is the epitome of a balanced archetype. The "TEMPEST" harnesses the very nature of wind and builds up their "STORM METER" through basic attack damage to the enemy. When their "STORM METER" is full their special attacks and ultimate unlock new abilities, providing them will incredible power at the cost of consuming the storm meter. The "TEMPEST" is a mellow headed godlike being, that progresses through the world like a leaf in the wind. Their mellowness only lost their whirling emotions of desire.
 ***
