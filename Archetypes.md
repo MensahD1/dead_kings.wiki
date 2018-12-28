@@ -55,20 +55,11 @@ Archetype Dash
 * Background: The "RAIJIN" archetype has high damage, shred and furor supply and is an energy based archetype. The "RAIJIN" has low defense and average amounts in other stats The basic attacks of the "RAIJIN" archetype attack charges onto the enemy, which can be manipulated in many ways. The "RAIJIN" archetype is a worshiper of an ancient thunder god. The "RAIJIN" is reserved, quiet and care not for the things of this world. They fight to honor themselves and their beliefs, caring little for the distractions around them.
 ***
 
-**RAIJIN**
-***
-* Style: High Damage, Very High Shred, Very High Furor
-* Primary Weapon: Lightning Bolts
-* Secondary Weapon: Tome of Thunders 
-* Finisher: ["LIGHTNING STRIKES TWICE"] The "RAIJIN" calls forth a storm and rises into the sky. "RAIJIN" releases a pillar of lighting onto the enemy, for each thunder charge on the enemy "RAIJIN" gains furor back and decreases enemy defense. "RAIJIN" then releases a second strike on the enemy with increased damage.
-* Background: The "RAIJIN" archetype has high damage, shred and furor supply and is an energy based archetype. The "RAIJIN" has low defense and average amounts in other stats The basic attacks of the "RAIJIN" archetype attack charges onto the enemy, which can be manipulated in many ways. The "RAIJIN" archetype is a worshiper of an ancient thunder god. The "RAIJIN" is reserved, quiet and care not for the things of this world. They fight to honor themselves and their beliefs, caring little for the distractions around them.
-***
-
 **TEMPEST**
 ***
-* Style: High Damage, Very High Shred, Very High Furor
-* Primary Weapon: Lightning Bolts
-* Secondary Weapon: Tome of Thunders 
-* Finisher: ["LIGHTNING STRIKES TWICE"] The "RAIJIN" calls forth a storm and rises into the sky. "RAIJIN" releases a pillar of lighting onto the enemy, for each thunder charge on the enemy "RAIJIN" gains furor back and decreases enemy defense. "RAIJIN" then releases a second strike on the enemy with increased damage.
-* Background: The "RAIJIN" archetype has high damage, shred and furor supply and is an energy based archetype. The "RAIJIN" has low defense and average amounts in other stats The basic attacks of the "RAIJIN" archetype attack charges onto the enemy, which can be manipulated in many ways. The "RAIJIN" archetype is a worshiper of an ancient thunder god. The "RAIJIN" is reserved, quiet and care not for the things of this world. They fight to honor themselves and their beliefs, caring little for the distractions around them.
+* Style: Balanced, Very High Speed
+* Primary Weapon: Wind Scythe
+* Secondary Weapon: Tome of Winds 
+* Finisher: ["WHIRLWIND"] The "TEMPEST" 
+* Background: The "TEMPEST" archetype has high damage, shred and furor supply and is an energy based archetype. The "RAIJIN" has low defense and average amounts in other stats The basic attacks of the "RAIJIN" archetype attack charges onto the enemy, which can be manipulated in many ways. The "RAIJIN" archetype is a worshiper of an ancient thunder god. The "RAIJIN" is reserved, quiet and care not for the things of this world. They fight to honor themselves and their beliefs, caring little for the distractions around them.
 ***
