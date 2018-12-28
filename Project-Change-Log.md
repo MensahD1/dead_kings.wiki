@@ -17,4 +17,9 @@ Worked on all of the previously created classes. All interfaces are completed fo
 December 27, 2018
 ***
 
+Finished developing background of archetypes on new wiki page.
+
+December 28, 2018
+***
+
 
